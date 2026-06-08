@@ -1,0 +1,36 @@
+name: pulsetrack
+description: "PulseTrack — gesture-driven habit & focus tracker (GetX + Clean architecture)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management (mandatory).
+  get: ^4.6.6
+
+  # Local storage (mandatory: Hive, no SharedPreferences for app data).
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Biometric auth (Task 1). The PIN fallback uses NO package — CustomPainter
+  # + AnimatedContainer only.
+  local_auth: ^2.3.0
+
+  # PIN hashing (Task 1) — we never store the raw PIN.
+  crypto: ^3.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

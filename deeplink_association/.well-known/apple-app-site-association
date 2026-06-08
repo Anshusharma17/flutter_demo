@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "TEAMID123.com.pulsetrack.pulsetrack",
+        "paths": [
+          "/habit/*",
+          "/focus/*"
+        ]
+      }
+    ]
+  }
+}
